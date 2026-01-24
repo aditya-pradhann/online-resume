@@ -1,26 +1,21 @@
-import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-  faLinkedin,
-  faGithub,
-} from "@fortawesome/free-brands-svg-icons";
+import { faLinkedin } from "@fortawesome/free-brands-svg-icons";
 import { faEnvelope } from "@fortawesome/free-regular-svg-icons";
 
 import "../styles/style.scss";
 
-export const Header = ({onOpenModal}) => {
+export const Header = ({ onOpenModal }) => {
   const social = [
     {
       iconName: faLinkedin,
       link: "https://www.linkedin.com/in/pradhanadi/",
     },
-    { iconName: faGithub, link: "https://github.com/aditya-pradhann" },
     { iconName: faEnvelope, mailTo: "adityaa.pradhan@outlook.com" },
   ];
 
   const openDownloadResumeModal = () => {
     onOpenModal(true);
-  }
+  };
 
   return (
     <header className="hero py-24">
@@ -28,10 +23,20 @@ export const Header = ({onOpenModal}) => {
         <h1>Aditya Pradhan</h1>
         <h2>Senior Software Engineer</h2>
         <p>
-          Experienced Software Developer specializing in delivering high-performance solutions with Angular. Proven track record of leading projects, optimizing code, and enhancing user experiences. Committed to innovation, collaboration, and timely, client-focused results.
+          Experienced Software Developer specializing in delivering
+          high-performance solutions with Angular. Proven track record of
+          leading projects, optimizing code, and enhancing user experiences.
+          Committed to innovation, collaboration, and timely, client-focused
+          results.
         </p>
         <div className="btn-cont mt-1">
-          <button className='btn btn-primary' type="button" onClick={openDownloadResumeModal}>Resume</button>
+          <button
+            className="btn btn-primary"
+            type="button"
+            onClick={openDownloadResumeModal}
+          >
+            Resume
+          </button>
         </div>
       </div>
 
