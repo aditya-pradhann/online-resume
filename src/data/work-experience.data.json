@@ -1,8 +1,19 @@
 [
   {
+    "duration": "Aug 2024 - Present",
+    "title": "Senior Consultant - Luminous (via Truminds)",
+    "desc": "As a Senior Consultant at Luminous Power, I lead and support multiple Angular-based web applications, working closely with business stakeholders and management to elicit requirements and translate them into clear, actionable deliverables. I coordinate day-to-day with QA and the mobile app team to ensure alignment, smooth handoffs, and timely releases, collaborating with cross-functional teams across multiple locations to keep delivery seamless. I've also contributed to building real-time chat capabilities, enabling user-support agent and user-AI interactions to improve responsiveness and support workflows. I strengthen application security by designing and enforcing Content Security Policy (CSP) headers—using nonces/hashes, restricting script/style sources, and tightening frame/connect policies—to reduce XSS risk and prevent unauthorized content execution. In parallel, I co-manage the development team, ensuring consistent execution, quality delivery, and adherence to timelines.",
+    "skills": [
+      "Typescript",
+      "Angular",
+      "Web Sockets",
+      "Content Security Policy (CSP)"
+    ]
+  },
+  {
     "duration": "Aug 2021 - Present",
-    "title": "Senior Software Engineer - Truminds",
-    "desc": "Since joining Truminds in August 2021, I've been involved in diverse projects. I have managed front-end development teams across projects in IoT connectivity, MIS, and telecom services, collaborating with clients to refine and implement feature enhancements for optimal satisfaction. I have been involved in technical design discussions, oversaw portal redesigns, and integrated new features using Angular and React, ensuring alignment with client needs. I translated client requirements into clear Figma designs, worked with QA to improve testing procedures, and resolved issues quickly to maintain project timelines and deliverables.",
+    "title": "Senior Engineer - Truminds",
+    "desc": "Since joining Truminds in August 2021, I've contributed to a wide range of projects and led front-end development teams across IoT connectivity, MIS, and telecom services. I partner closely with clients to refine requirements and deliver feature enhancements that improve user experience and satisfaction. I participate in technical design discussions, oversee portal redesigns, and implement new functionality using Angular and React, ensuring solutions align with business needs. I also convert requirements into detailed Figma designs, collaborate with QA to strengthen testing processes, and troubleshoot issues quickly to keep timelines and deliverables on track.",
     "skills": [
       "Typescript",
       "JavaScript",
