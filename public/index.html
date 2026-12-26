@@ -1,25 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-  <meta charset="utf-8" />
-  <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#000000" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Aditya Pradhan - Senior Software Engineer with experience at Truminds Systems Softwares, IoT83, ProfEdge Solutions, and Arohar Technologies.">
-  <meta name="keywords"
-    content="Aditya Pradhan, Senior Software Engineer, Truminds Systems Softwares, IoT83, ProfEdge Solutions, Arohar Technologies, Resume">
-  <meta name="author" content="Aditya Pradhan">
-  <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-  <title>Aditya Pradhan - Senior Software Engineer</title>
-</head>
-
-<body>
-  <noscript>You need to enable JavaScript to run this app.</noscript>
-  <div id="root"></div>
-</body>
-
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1345cf" />
+    <link rel="icon" href="%PUBLIC_URL%/mark.svg" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <title>Résumé</title>
+    <script>
+      let preference;
+      try { preference = localStorage.getItem("resume-theme"); } catch {}
+      document.documentElement.dataset.theme = preference ||
+        (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    </script>
+  </head>
+  <body>
+    <noscript><a href="%PUBLIC_URL%/static/AdityaPradhan.pdf">Download résumé (PDF)</a></noscript>
+    <div id="root"></div>
+  </body>
 </html>

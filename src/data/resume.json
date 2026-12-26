@@ -1,0 +1,99 @@
+{
+  "name": "Aditya Pradhan",
+  "email": "adityaa.pradhan@outlook.com",
+  "linkedin": "https://www.linkedin.com/in/pradhanadi/",
+  "portfolio": "https://adityapradhan.dev",
+  "url": "https://resume.adityapradhan.dev/",
+  "summary": "I lead front-end teams building Angular and React applications for IoT, telecom and energy clients. I take projects from the first design discussion through testing and release.",
+  "skills": {
+    "Front end": ["Angular", "React", "TypeScript", "JavaScript", "Sass", "CSS", "HTML"],
+    "Real-time apps and security": ["WebSockets", "Content Security Policy (CSP)"],
+    "Tools and testing": ["Figma", "VS Code", "Git", "Jest", "Unit testing"],
+    "Operating systems": ["macOS", "Linux", "Windows"],
+    "Leadership": ["Team management", "Technical design", "Requirements gathering", "Release planning"]
+  },
+  "experience": [
+    {
+      "company": "Truminds Software Systems",
+      "location": "Gurgaon, Haryana",
+      "roles": [
+        {
+          "position": "Technical Lead",
+          "duration": "April 2026 - Present",
+          "highlights": [
+            "Lead front-end development and support for multiple Angular applications in the energy sector.",
+            "Work with business stakeholders to turn feature requests into user flows and development tasks.",
+            "Guide technical design discussions and translate client workflows into Figma designs for developers.",
+            "Co-manage the development team, track delivery against deadlines and resolve technical blockers.",
+            "Coordinate testing with QA and mobile teams across locations to resolve issues before each release."
+          ]
+        },
+        {
+          "position": "Senior Engineer",
+          "duration": "Aug 2021 - March 2026",
+          "highlights": [
+            "Led Angular and React portal redesigns for IoT, telecom and management information systems (MIS).",
+            "Helped build real-time chat with WebSockets to connect customers with support agents and AI assistants.",
+            "Tightened Content Security Policy across Angular apps to restrict scripts and network connections."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "IoT83",
+      "location": "Gurgaon, Haryana",
+      "roles": [
+        {
+          "position": "Senior Software Engineer",
+          "duration": "Feb 2021 - July 2021",
+          "highlights": [
+            "Migrated a portal from React to Angular while preserving existing workflows.",
+            "Led technical delivery for several product modules and built reusable components.",
+            "Reviewed code and unit tests, wrote tests in Jest and defined functional test cases with QA.",
+            "Proposed solutions in design reviews and applied shared coding patterns across modules."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "ProfEdge Solutions",
+      "location": "Gurgaon, Haryana",
+      "roles": [
+        {
+          "position": "Software Engineer",
+          "duration": "June 2019 - Jan 2021",
+          "highlights": [
+            "Led the migration of a survey platform from PHP to Angular.",
+            "Worked directly with clients to define features, plan development tasks and support existing applications.",
+            "Diagnosed localization issues, documented fixes and kept customers updated as issues were resolved.",
+            "Managed multiple QA environments and coordinated releases with deployment teams.",
+            "Reviewed code and presented proposed solutions in technical discussions and whiteboard sessions."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Arohar Technologies",
+      "location": "Dehradun, Uttarakhand",
+      "roles": [
+        {
+          "position": "Software Engineer",
+          "duration": "Nov 2018 - Apr 2019",
+          "highlights": [
+            "Developed features across multiple ASP.NET and AngularJS projects.",
+            "Worked with developers and QA to identify, track and fix bugs before scheduled releases."
+          ]
+        }
+      ]
+    }
+  ],
+  "education": {
+    "degree": "Bachelor of Technology in Information Technology",
+    "school": "Graphic Era Hill University, Dehradun, Uttarakhand",
+    "duration": "2014 - 2018"
+  },
+  "pdf": {
+    "filename": "AdityaPradhan.pdf",
+    "phone": "+91-9205781915"
+  }
+}
