@@ -1,150 +1,80 @@
-/* Media query for medium-sized screens (tablets) */
-@media only screen and (max-width: 992px) {
-    .container {
-      padding: 15px; /* Adjust padding for smaller screens */
-    }
-  
-    .separator {
-      flex-direction: column;
-      .header {
-        width: 100%;
-      }
-  
-      .about {
-        width: 100%;
-      }
-  
-      .work-month-year {
-        width: 100%;
-        p {
-          margin: 0;
-        }
-      }
-  
-      .desc {
-        width: 100%;
-        p {
-          margin-top: 0;
-        }
-      }
-    }
-  
-    header {
-      &.hero {
-          height: 55vh;
-          p {
-              width: 90%;
-          }
-      }
-    }
-  
-    .about {
-      main {
-          padding-top: 0;
-      }
-    }
-  }
-  
-  /* Media query for small screens (phones) */
-  @media only screen and (max-width: 768px) {
-    .container {
-      padding: 0 20px; /* Further adjust padding for smaller screens */
-    }
-    .separator {
-      flex-direction: column;
-      .header {
-        width: 100%;
-      }
-  
-      .about {
-        width: 100%;
-      }
-  
-      .work-month-year {
-        width: 100%;
-        p {
-          margin: 0;
-        }
-      }
-  
-      .desc {
-        width: 100%;
-        p {
-          margin-top: 0;
-        }
-      }
-    }
-  
-    header {
-      &.hero {
-          height: 55vh;
-          p {
-              width: 90%;
-          }
-      }
-    }
-  
-    .about {
-      main {
-          padding-top: 0;
-      }
-    }
+@media (max-width: 70rem) {
+  .resume { margin: 0 auto; }
+}
 
-    .modal-content {
-      width: 100%; /* Full width on small screens */
-      padding: 15px;
-    }
+@media (max-width: 53rem) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "contact" "career" "background";
   }
-  
-  /* Media query for extra small screens (small phones) */
-  @media only screen and (max-width: 400px) {
-    .container {
-      padding: 0 14px; /* Reduce padding even more for very small screens */
+  .contact {
+    padding-block: .75rem;
+    h2 { display: none; }
+    nav {
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: .35rem 1.3rem;
+      border: 0;
+      padding: 0;
     }
-    .separator {
-      flex-direction: column;
-      .header {
-        width: 100%;
-      }
-  
-      .about {
-        width: 100%;
-      }
-  
-      .work-month-year {
-        width: 100%;
-        p {
-          margin: 0;
-        }
-      }
-  
-      .desc {
-        width: 100%;
-        p {
-          margin-top: 0;
-        }
-      }
-    }
-  
-    header {
-      &.hero {
-          height: 55vh;
-          p {
-              width: 90%;
-          }
-      }
-    }
-  
-    .about {
-      main {
-          padding-top: 0;
-      }
-    }
+    .download { margin: 0; }
+  }
+  .skills dl { grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); }
+}
 
-    .modal-content {
-      width: 100%; /* Full width on mobile screens */
-      padding: 10px;
-    }
-  
+@media (max-width: 39rem) {
+  .resume { --gutter: 1.25rem; --rail: 1.25rem; }
+  .banner {
+    padding-block: 1.8rem;
+    > svg { width: 24%; }
+    h1 { font-size: clamp(1.75rem, 8vw, 2.5rem); }
   }
-  
+  .theme { right: .75rem; top: .75rem; }
+  .contact {
+    nav { display: grid; grid-template-columns: auto auto; justify-content: start; gap: .25rem 5vw; }
+    a { font-size: .925rem; gap: .45rem; }
+    .download { padding-inline: .7rem; }
+  }
+  .career { padding-block: 1.5rem; }
+  .employer, .role {
+    flex-direction: column;
+  }
+}
+
+@media print {
+  @page { size: A4; margin: 12mm; }
+  :root, :root[data-theme="dark"] {
+    --canvas: white;
+    --side: white;
+    --paper: white;
+    --ink: black;
+    --text: black;
+    --quiet: black;
+    --accent: #143880;
+  }
+  .resume { margin: 0; box-shadow: none; }
+  .columns, .skills dl, .role { display: block; }
+  .theme, .banner > svg, .contact nav, .contact h2 { display: none; }
+  .banner, .contact, .career, .background { padding: 0; color: black; background: white; }
+  .banner h1 { font-size: 21pt; }
+  .resume h2 { margin: .4rem 0; font-size: 13pt; break-after: avoid; }
+  .print-contact { display: block; font-size: 9pt; }
+  .career, .background, .employer span, .role span { font: 10.5pt/1.32 Arial, sans-serif; }
+  .summary, .summary p, .employer { margin: 0; }
+  .education { break-inside: avoid; margin-top: 6pt; padding-top: 0; }
+  .education p + p { margin-top: 0; }
+  .role span::before { content: " | "; }
+  .experience {
+    article, article + article { break-inside: avoid; margin-top: 6pt; padding-top: 5pt; }
+    h3 { font-size: 11pt; margin-bottom: 2pt; }
+    ul, li + li { margin-top: 2pt; }
+    .position + .position { margin-top: 6pt; }
+  }
+  .skills {
+    break-inside: avoid;
+    dl { margin-top: 0; }
+    dt, dd { display: inline; }
+    dt::after { content: " - "; }
+  }
+}
